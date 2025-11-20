@@ -1,0 +1,84 @@
+:root {
+    --bg: #f6f8fa;
+    --card: #fff;
+    --accent: #2563eb;
+    --muted: #6b7280
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: #111
+}
+
+.container {
+    max-width: 720px;
+    margin: 40px auto;
+    padding: 24px
+}
+
+h1 {
+    margin: 0 0 16px
+}
+
+.form,
+.result {
+    background: var(--card);
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.05)
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 8px
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 6px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px
+}
+
+.controls {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px
+}
+
+.btn {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    background: #fff;
+    cursor: pointer
+}
+
+.btn.primary {
+    background: var(--accent);
+    color: #fff;
+    border-color: transparent
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed
+}
+
+footer {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 13px
+}
